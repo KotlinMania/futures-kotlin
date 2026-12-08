@@ -42,12 +42,10 @@ rust-lang-kotlin = { module = "io.github.kotlinmania:rust-lang-kotlin", version.
 
 [bundles]
 futures-commonMain = [
+  "rust-lang-kotlin",
   "quote-kotlin",
   "syn-kotlin",
 ]
 futures-commonMainApi = [
   "proc-macro2-kotlin",
-]
-rust-lang-commonMain = [
-  "rust-lang-kotlin",
 ]
