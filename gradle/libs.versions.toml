@@ -45,7 +45,42 @@ futures-commonMain = [
   "rust-lang-kotlin",
   "quote-kotlin",
   "syn-kotlin",
+  "proc-macro2-kotlin",
 ]
 futures-commonMainApi = [
   "proc-macro2-kotlin",
+]
+futures-kotlin-alloc-featureMain = [
+  "rust-lang-kotlin",
+  "syn-kotlin",
+]
+futures-kotlin-std-featureTest = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-alloc-featureTest = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-std-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-sink-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-async-await-macro-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-async-await-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-compat-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-write-all-vectored-featureTest = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-write-all-vectored-featureMain = [
+  "rust-lang-kotlin",
+]
+futures-kotlin-bilock-or-sink-or-io-featureMain = [
+  "rust-lang-kotlin",
 ]
